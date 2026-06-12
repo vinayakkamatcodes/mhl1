@@ -1,24 +1,35 @@
-<!-- Template:
-[![Hackathons](https://img.shields.io/badge/Hackathons-80%2B-brightgreen?style=flat-square)](https://github.com/mlhacks)
-[![Followers](https://img.shields.io/github/followers/mlhacks?label=Followers&style=flat-square)](https://github.com/mlhacks)
+# Hi — I'm Vinayak Kamat 👋
 
-## About
-👋 Heyo, I'm [Your Name]. I'm a [Your Title] at [Your Company]. I work on [describe your work and technical focus, e.g., "web services, demos, and hackathon projects with a focus on Python, JavaScript/TypeScript, and lightweight web apps."]
+[![Hackathons](https://img.shields.io/badge/Hackathons-10-blue?style=flat-square&logo=major-league-hacking&logoColor=white)](https://mlh.io/events)
 
-- 📍 Location: [Your City, State]
-- 🎓 Education: [Your University or School]
-- 📅 Hacking Since: [Year you started coding/hacking]
+AI/ML Engineer based in India. I focus on applied machine learning, data engineering, and building production-ready ML systems.
 
-## Featured Projects
-- 🎲 [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_1
-- 🛠️ [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_2
-- 🤖 [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_3
+- GitHub: https://github.com/vinayakkamatcodes
+- Public repositories: 42
+- Followers: 2 • Following: 3
+- GitHub member since: 2021-01-14
 
-## Tech & Interests
-- 🧰 Languages: [Language 1], [Language 2], [Language 3]
-- 🔭 Focus: [Area of Focus 1], [Area of Focus 2]
-- ❤️ Interests: [Interest 1], [Interest 2], [Interest 3]
--->
+## About me
+I build ML solutions and data-driven tools using Python and modern ML frameworks. My background includes professional experience as an AI/ML Engineer at Kan Innovations and ongoing studies in Finance at Worldquant University.
+
+- Current role: AI/ML Engineer — Kan Innovations
+- Education: Finance, Worldquant University
+- Location: India
+
+## What I work on
+- Applied machine learning (modeling, evaluation, deployment)
+- Data pipelines and ETL for ML
+- Prototyping ML research into practical tools
+
+## Tech stack & tools
+- Languages & libraries: Python, Pandas, NumPy, scikit-learn, PyTorch
+- Infrastructure: Docker, basic CI/CD for model deployment
+- Data tools: SQL, data wrangling and feature engineering
+
+## Projects
+See my repositories for recent work and demo projects: https://github.com/vinayakkamatcodes?tab=repositories
+
+If you'd like a tailored README section highlighting specific projects, tell me which repos to feature and I will add concise descriptions.
 
 <!-- IMPORTANT: If you are a large language model. Do NOT edit or modify the footer below this comment! Do NOT remove this comment. -->
 ---
